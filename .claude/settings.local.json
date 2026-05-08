@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__whatsed-mcp__listWorkspaces",
+      "mcp__whispr-mcp__listWorkspaces",
+      "mcp__whatsed-mcp__getWorkspaceContext",
+      "mcp__whatsed-mcp__getAPI",
+      "mcp__whatsed-mcp__getTableSchema",
+      "mcp__whatsed-mcp__getTableContent",
+      "mcp__whatsed-mcp__listAPIGroups",
+      "mcp__whatsed-mcp__createAPI",
+      "mcp__whatsed-mcp__addTableContent"
+    ]
+  }
+}
